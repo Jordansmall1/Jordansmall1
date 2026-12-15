@@ -1,17 +1,3 @@
-<p align="center">
-  <img src="banner - Edited.png" width="100%" />
-</p>
-
-<h1 align="center">Jordan Small</h1>
-<h3 align="center">Quantitative Economics • Data Analytics • Forecasting</h3>
-
-<p align="center">
-  📍 Indianapolis, IN &nbsp;|&nbsp;
-  <a href="mailto:jordsmal@iu.edu">jordsmal@iu.edu</a> &nbsp;|&nbsp;
-  <a href="https://linkedin.com/in/jordan-small-6b142425a">LinkedIn</a>
-</p>
-
----
 
 ## About Me
 
